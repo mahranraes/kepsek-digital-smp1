@@ -24,8 +24,6 @@ jobs:
           distribution: temurin
           java-version: 17
 
-      - uses: android-actions/setup-android@v3
-
       - name: Pasang dependensi dan periksa
         run: |
           npm install --no-audit --no-fund
