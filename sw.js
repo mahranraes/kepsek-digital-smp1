@@ -1,5 +1,5 @@
 // Service worker: cache-first agar aplikasi jalan offline. Naikkan VERSI setiap kali berkas aplikasi berubah.
-const VERSI = 'kepsek-v3';
+const VERSI = 'kepsek-v4';
 const BERKAS = [
   './', 'index.html', 'manifest.webmanifest',
   'assets/css/style.css', 'assets/js/app.js',
