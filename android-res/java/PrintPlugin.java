@@ -21,7 +21,7 @@ public class PrintPlugin extends Plugin {
                 try {
                     PrintManager pm = (PrintManager) getActivity().getSystemService(Context.PRINT_SERVICE);
                     PrintDocumentAdapter adapter = getBridge().getWebView().createPrintDocumentAdapter(title);
-                    pm.print(title, adapter, new PrintAttributes.Builder().build());
+                    pm.print(title, adapter, new PrintAttributes.Builder().setMediaSize(PrintAttributes.MediaSize.ISO_A4).setMinMargins(new PrintAttributes.Margins(984, 787, 787, 787)).build());
                     call.resolve();
                 } catch (Exception e) {
                     call.reject(String.valueOf(e.getMessage()));
